@@ -16,6 +16,8 @@ https://www.im.natixis.com/content/dam/natixis/website/insights/investor-sentime
 
 生活在这个国家需做好份内的调研，孩子不是负载父母不切实际的妄想的奴隶，也不是为国家宏大叙事牺牲的工具。只把孩子作为出气筒，作为个人阶级跃迁的工具人，不配为人。
 
+[山河有声 - 为何平庸的父母，却无法接受平庸的孩子？](https://www.bilibili.com/video/BV1dv17z3Eca)
+
 ## 序·赛博朋克边缘行者
 
 ### 开场词
