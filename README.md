@@ -64,9 +64,9 @@
 ## Contributors
 
 > [!important]
-> 可使用 https://contrib.rocks 生成 Contributors 图表。由于 git 历史过大，导致生成内容缺失，故不再展示。
+> 可使用 https://contrib.rocks 生成 Contributors 图表。由于 git 历史过大，曾重置历史记录，导致生成 Contributors 名单丢失，故不再展示。
 
-最后，感谢所有参与 PR 的朋友。
+最后，感谢所有曾参与 PR 的朋友。
 
 <p align="center">
 <a href="https://gitranks.com/profile/hoochanlon"><img src="https://gitranks.com/badge/user/hoochanlon/profile-card.svg?scheme=violet" alt="hoochanlon on GitRanks: profile"></a>
