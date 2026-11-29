@@ -68,4 +68,9 @@
 
 最后，感谢所有参与 PR 的朋友。
 
+<p align="center">
+<a href="https://gitranks.com/profile/hoochanlon"><img src="https://gitranks.com/badge/user/hoochanlon/profile-card.svg?scheme=violet" alt="hoochanlon on GitRanks: profile"></a>
+</p>
+
+
 
