@@ -63,8 +63,8 @@
 
 ## Contributors
 
-> [!important]
-> 可使用 https://contrib.rocks 生成 Contributors 图表。由于 git 历史过大，曾重置历史记录，导致生成 Contributors 名单丢失，故不再展示。
+> [!caution]
+> 由于 git 历史过大，曾重置历史记录，导致生成 [Contributors](https://contrib.rocks) 名单丢失，故不再展示。
 
 最后，感谢所有曾参与 PR 的朋友。
 
