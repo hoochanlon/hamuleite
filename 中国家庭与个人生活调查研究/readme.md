@@ -10,13 +10,6 @@
 >   * 人间防骗指南：https://github.com/QERSSD/HowToAvoidScams
 >   * 高性价比人生指南：https://github.com/eternity4719/HowToLiveBetter
 
-2026全球养老保障指数(44个主要经济体全榜)：
-
-https://www.im.natixis.com/content/dam/natixis/website/insights/investor-sentiment/2026/2026-gri/2026-natixis-global-retirement-index.pdf
-
-生活在这个国家需做好份内的调研，孩子不是负载父母不切实际的妄想的奴隶，也不是为国家宏大叙事牺牲的工具。只把孩子作为出气筒，作为个人阶级跃迁的工具人，不配为人。
-
-[山河有声 - 为何平庸的父母，却无法接受平庸的孩子？](https://www.bilibili.com/video/BV1dv17z3Eca)
 
 ## 序·赛博朋克边缘行者
 
@@ -84,6 +77,22 @@ https://www.im.natixis.com/content/dam/natixis/website/insights/investor-sentime
 
 * [【中英纪录片】生而贫穷 2011—2025 born poor 2025](https://www.bilibili.com/video/BV11iHF6PECX)
 * [日本NHK深度跟拍北京外卖小哥：被AI算法追赶的真实人生（中字熟肉）](https://www.bilibili.com/video/BV1yTsi66EKY)
+
+
+### 马鹿野郎
+
+中国的经济转型（债务、人口、去全球化及2035年情景）：
+
+https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-09/250903_McMahon_China_Transition_0.pdf
+
+2026全球养老保障指数(44个主要经济体全榜)：
+
+https://www.im.natixis.com/content/dam/natixis/website/insights/investor-sentiment/2026/2026-gri/2026-natixis-global-retirement-index.pdf
+
+生活在这个国家需做好份内的调研，孩子不是负载父母不切实际的妄想的奴隶，也不是为国家宏大叙事牺牲的工具。只把孩子作为出气筒，作为个人阶级跃迁的工具人，不配为人。
+
+[山河有声 - 为何平庸的父母，却无法接受平庸的孩子？](https://www.bilibili.com/video/BV1dv17z3Eca)
+
 
 ## 一、最值得优先阅读的长期调查
 
