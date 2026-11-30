@@ -10,6 +10,7 @@
 * 从科技与开源的角度，导读国际隐私、匿名网络与审查新闻：https://anoni.net/news/zh-cn
 * 睡前消息：https://archive.bedtime.news/main
 * 端点星：https://terminus2049.github.io
+* 民生观察：https://msguancha.com
 * 中国民间档案馆：https://minjian-danganguan.org/zh-cn/archive
 
 
