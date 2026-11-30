@@ -12,6 +12,8 @@
 * 端点星：https://terminus2049.github.io
 * 民生观察：https://msguancha.com
 * 中国民间档案馆：https://minjian-danganguan.org/zh-cn/archive
+* 404文库：chinese/404-articles-archive
+* 财新备份文章：
 
 
 > [!note]
