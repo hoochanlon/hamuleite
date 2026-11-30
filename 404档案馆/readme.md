@@ -4,6 +4,7 @@
 #### 中国
 
 
+* [龙源期刊网（Longyuan）普林斯顿大学图书馆](https://libguides.princeton.edu/ealdbs/chinese#s-lg-box-5920227)
 * 港大 Weiboscope 数据集：https://datahub.hku.hk/articles/dataset/Weiboscope_Open_Data/16674565
 * 香港中文大学《21世纪》存档：https://github.com/saveweb/21C-Archive
 * 哈佛大学费正清中国研究中心（中国36问）：https://fairbank.fas.harvard.edu/wp-content/uploads/2022/02/%E4%B8%AD%E5%9B%BD36%E9%97%AE.pdf
@@ -16,7 +17,6 @@
 * 404文库：chinese/404-articles-archive
 * 财新备份文章：https://caixin.org （英语）
 
-[龙源期刊网（Longyuan）普林斯顿大学图书馆](https://libguides.princeton.edu/ealdbs/chinese#s-lg-box-5920227)
 
 
 > [!note]
