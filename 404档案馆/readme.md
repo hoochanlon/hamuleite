@@ -1,12 +1,12 @@
-### 和谐历史档案馆
+## 女皇逝去的紫荆花
+
+### 和谐档案馆
 
 > 　こういう人があった。勝利者というものは、相手が虎のような鷹のようなものであれかしと願い、それでこそ彼は初めて勝利の歓喜を感じるのだ。もし相手が羊のようなものだったら、彼はかえって勝利の<ruby><rb>無聊</rb><rp>（</rp><rt>ぶりょう</rt><rp>）</rp></ruby>を感じる。また勝利者というものは、一切を征服したあとで死ぬものは死に、<ruby><rb>降</rb><rp>（</rp><rt>くだ</rt><rp>）</rp></ruby>るものは降って、「<ruby><rb>臣誠惶誠恐死罪死罪</rb><rp>（</rp><rt>しんせいこうせいきょうしざいしざい</rt><rp>）</rp></ruby>」というような状態になると、彼は敵が無くなり相手が無くなり友達が無くなり、たった一人上にいる自分だけが別物になって、<ruby><rb>凄</rb><rp>（</rp><rt>すさま</rt><rp>）</rp></ruby>じく淋しくかえって勝利者の悲哀を感じる。ところが我が阿Ｑにおいてはこのような欠乏はなかった。ひょっとするとこれは<ruby><rb>支那</rb><rp>（</rp><rt>しな</rt><rp>）</rp>の精神文明が全球第一である一つの証拠かもしれない。</ruby><br>
 >
 > この文章は井上紅梅訳の[『阿Ｑ正伝·第四章 恋愛の悲劇』](https://www.aozora.gr.jp/cards/001124/files/42934_16419.html)
 
-
 #### 中国
-
 
 * [龙源期刊网（Longyuan）普林斯顿大学图书馆](https://libguides.princeton.edu/ealdbs/chinese#s-lg-box-5920227)
 * 港大 Weiboscope 数据集：https://datahub.hku.hk/articles/dataset/Weiboscope_Open_Data/16674565
@@ -20,7 +20,6 @@
 * 中国民间档案馆：https://minjian-danganguan.org/zh-cn/archive
 * 404文库：chinese/404-articles-archive
 * 财新备份文章：https://caixin.org （英语）
-
 
 
 > [!caution]
