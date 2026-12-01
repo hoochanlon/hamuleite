@@ -28,8 +28,9 @@
 * 端点星：https://terminus2049.github.io
 * 民生观察：https://msguancha.com
 * 中国民间档案馆：https://minjian-danganguan.org/zh-cn/archive
-* 404文库：chinese/404-articles-archive
 * 财新备份文章：https://caixin.org （英语）
+* 404文库：chinese/404-articles-archive
+* hello-world/issues：zmike1993/hello-world/issues
 
 
 > 　こういう人があった。勝利者というものは、相手が虎のような鷹のようなものであれかしと願い、それでこそ彼は初めて勝利の歓喜を感じるのだ。もし相手が羊のようなものだったら、彼はかえって勝利の<ruby><rb>無聊</rb><rp>（</rp><rt>ぶりょう</rt><rp>）</rp></ruby>を感じる。また勝利者というものは、一切を征服したあとで死ぬものは死に、<ruby><rb>降</rb><rp>（</rp><rt>くだ</rt><rp>）</rp></ruby>るものは降って、「<ruby><rb>臣誠惶誠恐死罪死罪</rb><rp>（</rp><rt>しんせいこうせいきょうしざいしざい</rt><rp>）</rp></ruby>」というような状態になると、彼は敵が無くなり相手が無くなり友達が無くなり、たった一人上にいる自分だけが別物になって、<ruby><rb>凄</rb><rp>（</rp><rt>すさま</rt><rp>）</rp></ruby>じく淋しくかえって勝利者の悲哀を感じる。ところが我が阿Ｑにおいてはこのような欠乏はなかった。ひょっとするとこれは<ruby><rb>支那</rb><rp>（</rp><rt>しな</rt><rp>）</rp>の精神文明が全球第一である一つの証拠かもしれない。</ruby><br>
