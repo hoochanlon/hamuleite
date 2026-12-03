@@ -31,6 +31,7 @@
 <img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="48" />
 <img src="https://hatscripts.github.io/circle-flags/flags/gb.svg" width="48" />
 <img src="./public/assets/flags/hk(1959-1997).svg" width="48" />
+<img src="https://hatscripts.github.io/circle-flags/flags/sg.svg" width="48" />
 <img src="https://hatscripts.github.io/circle-flags/flags/jp.svg" width="48" />
 <img src="https://hatscripts.github.io/circle-flags/flags/tw.svg" width="48" />
 </p>
