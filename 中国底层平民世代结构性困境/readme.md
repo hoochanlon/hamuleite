@@ -207,7 +207,7 @@
 
 ## 参考文献
 
-### 第四章
+### 第四章参考部分
 
 Burrell, A., & Selman, L. E. (2022). *How do funeral practices impact bereaved relatives’ mental health, grief and bereavement? A mixed methods review with implications for COVID-19*. OMEGA—Journal of Death and Dying, 85(2), 345–383. https://doi.org/10.1177/0030222820941296
 
