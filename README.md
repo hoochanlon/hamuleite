@@ -1,6 +1,6 @@
 # *Hamlet of China’s Slums*
 
-<img width="1760" height="576" src="https://github.com/user-attachments/assets/5c640cf3-4bb7-47ff-ad80-ee68027fc56f" />
+<img width="1760" height="576" src="./public/assets/imgs/hamuleite.jpg" />
 
 > Shakespeare, W. (1992). *Hamlet* (A. R. Braunmuller, Ed.). Cambridge University Press.
 > 
@@ -30,7 +30,7 @@
 <p align="right" href="https://hatscripts.github.io/circle-flags/">
 <img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="48" />
 <img src="https://hatscripts.github.io/circle-flags/flags/gb.svg" width="48" />
-<img src="./public/hk(1959-1997).svg" width="48" />
+<img src="./public/assets/flags/hk(1959-1997).svg" width="48" />
 <img src="https://hatscripts.github.io/circle-flags/flags/jp.svg" width="48" />
 <img src="https://hatscripts.github.io/circle-flags/flags/tw.svg" width="48" />
 </p>
