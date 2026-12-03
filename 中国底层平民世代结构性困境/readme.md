@@ -209,35 +209,37 @@
 
 ### 第四章
 
-日本总务省统计局. (2025). *統計からみた我が国の高齢者*. https://www.stat.go.jp/data/topics/pdf/topics146.pdf
+Burrell, A., & Selman, L. E. (2022). *How do funeral practices impact bereaved relatives’ mental health, grief and bereavement? A mixed methods review with implications for COVID-19*. OMEGA—Journal of Death and Dying, 85(2), 345–383. https://doi.org/10.1177/0030222820941296
 
 OECD. (2025a). *Pensions at a glance 2025: Korea*. https://www.oecd.org/en/publications/pensions-at-a-glance-2025-country-notes_8a53ef12-en/korea-republic-of_5cd52913-en.html
 
 OECD. (2025b). *Old-age income poverty*. In *Pensions at a glance 2025*. https://www.oecd.org/en/publications/2025/11/pensions-at-a-glance-2025_76510fe4/full-report/old-age-income-poverty_3cd946d7.html
 
-内阁府. (2025). *孤立死者数の推计方法等について*. https://www.cao.go.jp/kodoku_koritsu/torikumi/wg/r6/pdf/houkokusyo.pdf
+日本总务省统计局. (2025). 統計からみた我が国の高齢者. https://www.stat.go.jp/data/topics/pdf/topics146.pdf
 
-韩国保健福祉部. (2025). *2024年度孤独死发生实态调查结果*. https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488039
+内阁府. (2025). 孤立死者数の推计方法等について. https://www.cao.go.jp/kodoku_koritsu/torikumi/wg/r6/pdf/houkokusyo.pdf
 
-全国人大常委会. (2024). *全国人民代表大会常务委员会关于实施渐进式延迟法定退休年龄的决定*. https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202501/t20250102_3979012.html
+韩国保健福祉部. (2025). 2024年度孤独死发生实态调查结果. https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0027&act=view&list_no=1488039
 
-人力资源社会保障部、财政部. (2021). *企业职工基本养老保险遗属待遇暂行办法*. 吉林省人力资源和社会保障厅. https://hrss.jl.gov.cn/gg/202111/t20211130_8305094.html
+全国人大常委会. (2024). 全国人民代表大会常务委员会关于实施渐进式延迟法定退休年龄的决定. https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202501/t20250102_3979012.html
 
-辽宁省统计局. (2025年1月19日). *2024年全省经济运行情况*. https://tjj.ln.gov.cn/tjj/tjsj/sjfb/sqzx/2025011821363976950/index.shtml
+人力资源社会保障部、财政部. (2021). 企业职工基本养老保险遗属待遇暂行办法. 吉林省人力资源和社会保障厅. https://hrss.jl.gov.cn/gg/202111/t20211130_8305094.html
 
-辽宁省人力资源和社会保障厅. (2025年6月13日). *省十四届人大三次会议《关于提高省内农民基础养老金及养老待遇的建议》（第1431114号）的答复*. https://rst.ln.gov.cn/rst/zfxx/fdzdgknr/jyta/srddbjy/sssjrdschy2025/2025061310471877800/index.shtml
+辽宁省统计局. (2025年1月19日). 2024年全省经济运行情况. https://tjj.ln.gov.cn/tjj/tjsj/sjfb/sqzx/2025011821363976950/index.shtml
+
+辽宁省人力资源和社会保障厅. (2025年6月13日). 省十四届人大三次会议《关于提高省内农民基础养老金及养老待遇的建议》（第1431114号）的答复. https://rst.ln.gov.cn/rst/zfxx/fdzdgknr/jyta/srddbjy/sssjrdschy2025/2025061310471877800/index.shtml
 
 江门市人民政府. (2023年8月4日). *家属如何领取丧葬费和抚恤金？*. http://www.jiangmen.gov.cn/gzhd/msrx/hyb/content/post_2944930.html
 
 荔枝新闻. (2024年9月29日). *继承房产需提供奶奶父母的死亡证明，怎么办？*. https://m.jstv.com/news/2024/9/29/1289952006001340416.html
 
-邵美琦、司晓帅、周万鹏、唐成卓. (2024年4月2日). *一边攀比——部分农村地区高额殡葬费乱象直击*. 新华网. https://www.news.cn/local/20240402/2b048e0e71374c4ba012dd65d3283516/c.html
+邵美琦、司晓帅、周万鹏、唐成卓. (2024年4月2日). 一边攀比——部分农村地区高额殡葬费乱象直击. 新华网. https://www.news.cn/local/20240402/2b048e0e71374c4ba012dd65d3283516/c.html
 
-张建. (2024年4月5日). *墓地如何续费？“失联墓地”如何处置？听一听专家解惑*. 新京报. https://m.bjnews.com.cn/detail/1712304725169851.html
+张建. (2024年4月5日). 墓地如何续费？“失联墓地”如何处置？听一听专家解惑. 新京报. https://m.bjnews.com.cn/detail/1712304725169851.html
 
-国务院. (2025). *殡葬管理条例*（国务院令第824号，自2026年3月30日起施行）. 司法部国家行政法规库. https://xzfg.moj.gov.cn/front/law/detail?LawID=1788
+国务院. (2025). 殡葬管理条例（国务院令第824号，自2026年3月30日起施行）. 司法部国家行政法规库. https://xzfg.moj.gov.cn/front/law/detail?LawID=1788
 
-国家卫生健康委员会脑损伤质控评价中心、中华医学会神经病学分会神经重症协作组、中国医师协会神经内科医师分会神经重症专业委员会. (2019). *中国成人脑死亡判定标准与操作规范（第二版）*. 中华医学杂志, 99(17), 1288–1292. https://doi.org/10.3760/cma.j.issn.0376-2491.2019.17.003
+国家卫生健康委员会脑损伤质控评价中心、中华医学会神经病学分会神经重症协作组、中国医师协会神经内科医师分会神经重症专业委员会. (2019). 中国成人脑死亡判定标准与操作规范（第二版）. 中华医学杂志, 99(17), 1288–1292. https://doi.org/10.3760/cma.j.issn.0376-2491.2019.17.003
 
-Burrell, A., & Selman, L. E. (2022). *How do funeral practices impact bereaved relatives’ mental health, grief and bereavement? A mixed methods review with implications for COVID-19*. OMEGA—Journal of Death and Dying, 85(2), 345–383. https://doi.org/10.1177/0030222820941296
+
 
