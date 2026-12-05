@@ -349,6 +349,6 @@ Zelizer, V. A. (2000). The purchase of intimacy. *Law & Social Inquiry, 25*(3), 
 
 Zhao, M., & Hannum, E. (2019). Stark choices: Work-family trade-offs among migrant women and men in urban China. *Chinese Sociological Review, 51*(4), 365–396. https://doi.org/10.1080/21620555.2019.1635879
 
-潘绥铭. (2023). *风痕：我与性社会学互构*. 生活·读书·新知三联书店. 
+潘绥铭. (2023). 风痕：我与性社会学互构. 生活·读书·新知三联书店. 
 
-丁瑜. (2016). *她身之欲：珠三角流动人口社群特殊职业研究*. 社会科学文献出版社.
+丁瑜. (2016). 她身之欲：珠三角流动人口社群特殊职业研究. 社会科学文献出版社.
