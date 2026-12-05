@@ -39,6 +39,8 @@
 
 #### 台湾
 
+<a><img align="right" src="../public/assets/flags/tw.svg" width="370 " height="220" /></a>
+
 > 暗時呀廟口聽大人澎風 叔公講日本時代他尚界勇 姨婆唱著望春風　彼就是我的故鄉
 >
 > 臺語歌曲《故鄉》
