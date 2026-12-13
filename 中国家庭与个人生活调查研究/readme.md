@@ -9,6 +9,8 @@
 >  研究人生生活的新项目
 >   * 人间防骗指南：https://github.com/QERSSD/HowToAvoidScams
 >   * 高性价比人生指南：https://github.com/eternity4719/HowToLiveBetter
+>   * 人情世故指南：https://github.com/kkk-bot/HowToGetAlong
+>   * 上海交通大学生存手册：https://survivesjtu.gitbook.io/survivesjtumanual
 
 
 ## 序·赛博朋克边缘行者
